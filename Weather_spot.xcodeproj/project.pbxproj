@@ -8,6 +8,7 @@
 
 /* Begin PBXFileReference section */
 		45BB023D307E6FB3001A31E8 /* Weather_spot.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Weather_spot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		45DC1AB230CC31E300BBDC4A /* Weather-spot-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Weather-spot-Info.plist"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -30,6 +31,7 @@
 		45BB0234307E6FB3001A31E8 = {
 			isa = PBXGroup;
 			children = (
+				45DC1AB230CC31E300BBDC4A /* Weather-spot-Info.plist */,
 				45BB023F307E6FB3001A31E8 /* Weather_spot */,
 				45BB023E307E6FB3001A31E8 /* Products */,
 			);
@@ -243,6 +245,11 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Weather-spot-Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need to access your camera to add instant pictures to our app";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Shows your position on the map.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need to access your photos to add them to our app";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -274,6 +281,11 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Weather-spot-Info.plist";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need to access your camera to add instant pictures to our app";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Shows your position on the map.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "We need to access your photos to add them to our app";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

@@ -6,12 +6,19 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct Weather_spotApp: App {
+    @StateObject private var locationFetcher = LocationFetcher()
+
+    
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .environmentObject(locationFetcher)
         }
+        .modelContainer(for: LocationModel.self)
+
     }
 }

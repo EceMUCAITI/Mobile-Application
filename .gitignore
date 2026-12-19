@@ -1,0 +1,10 @@
+# Secrets
+Secrets.plist
+
+# Xcode
+.DS_Store
+xcuserdata/
+DerivedData/
+build/
+*.xcuserstate
+.swiftpm/
